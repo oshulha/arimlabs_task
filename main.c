@@ -39,7 +39,7 @@ static int find_and_decode_config(const char *self_path, unsigned char *out, int
     fclose(f);
 
     long pos = -1;
-    for (long i = 0; i + 4 <= sz; i++)
+    for (long i = sz - 4; i >= 0; i--)           /* <-- виправлено: шукаємо з кінця */
         if (memcmp(buf + i, CFG_MAGIC, 4) == 0) { pos = i + 4; break; }
     if (pos < 0 || pos + out_len > sz) { free(buf); return -1; }
 
