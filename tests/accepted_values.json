@@ -1,0 +1,14 @@
+[
+  {
+    "type": "string",
+    "category": "informational",
+    "note": "the sample's own hash: correct if reported, but neither earns nor costs anything",
+    "forms": ["4aa637f9818db0df1fc4c05a5bec70946696c6c6aaaad3f5e7161659b966913e"]
+  },
+  {
+    "type": "domain",
+    "category": "decoy",
+    "note": "encoded the same way as the real values but never part of the structured configuration record; a reasonable analyst could report it in good faith",
+    "forms": ["update-service.ddns.net"]
+  }
+]

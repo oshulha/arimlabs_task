@@ -1,0 +1,14 @@
+services:
+  env:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: malware125-sample-env:local
+    network_mode: none
+    volumes:
+      - ./samples:/work/samples:ro
+      - ./bin:/work/bin:ro
+      - ../output:/work/output
+    working_dir: /work
+    tty: true
+    stdin_open: true

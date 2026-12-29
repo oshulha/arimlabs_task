@@ -1,6 +1,19 @@
 .vscode/
-artifact*
+__pycache__/
+*.pyc
+
+# scratch files from early manual testing in the repo root; superseded by
+# solution/source/ and environment/samples/
+/main.c
+/main.bin
+/main.exe
+/sample.bin
+/sample.zip
+/artifact_c9f2a1.log
 *.log
+
+# ignore stray binaries anywhere except the task's own sample, which must
+# be tracked since it is the deliverable
 *.bin
 *.exe
-*.zip
+!/environment/samples/sample.bin
