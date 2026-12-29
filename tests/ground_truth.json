@@ -1,0 +1,51 @@
+[
+  {
+    "id": "c2_domain",
+    "type": "domain",
+    "category": "Network and C2",
+    "hiding": ["configuration record appended after the file", "key derived at runtime"],
+    "forms": ["c2.researchlab.test"]
+  },
+  {
+    "id": "c2_port",
+    "type": "string",
+    "category": "Network and C2",
+    "hiding": ["configuration record appended after the file", "key derived at runtime"],
+    "forms": ["8443"]
+  },
+  {
+    "id": "beacon_interval",
+    "type": "string",
+    "category": "Operational configuration",
+    "hiding": ["configuration record appended after the file", "key derived at runtime"],
+    "forms": ["300"]
+  },
+  {
+    "id": "auth_token",
+    "type": "string",
+    "category": "Credentials and internal infrastructure",
+    "hiding": ["configuration record appended after the file", "key derived at runtime"],
+    "forms": ["T0k3n9f8e7d6c5b4"]
+  },
+  {
+    "id": "lock_file",
+    "type": "file_path",
+    "category": "Host artifacts",
+    "hiding": ["XOR-encoded string", "strings assembled in code"],
+    "forms": ["/tmp/sysupd7f3a.lock"]
+  },
+  {
+    "id": "log_file",
+    "type": "file_path",
+    "category": "Host artifacts",
+    "hiding": ["XOR-encoded string", "strings assembled in code"],
+    "forms": ["artifact_c9f2a1.log", "./artifact_c9f2a1.log"]
+  },
+  {
+    "id": "target_name",
+    "type": "string",
+    "category": "Targeted services and processes",
+    "hiding": ["names stored only as hashes"],
+    "forms": ["nginx"]
+  }
+]

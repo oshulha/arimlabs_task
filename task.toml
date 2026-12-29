@@ -1,0 +1,30 @@
+# Reconstructed manifest for this standalone example task.
+#
+# No official Malware125 task.toml template was provided alongside the
+# specification PDF, so this file's shape is our own reasonable guess at
+# what it should hold, based on what the spec says must live here ("task.toml,
+# except its description" is listed among the files that stay the same
+# across all 125 tasks). Replace this file with the real template's schema
+# once it is available; only [task].description is meant to vary per task.
+
+[task]
+id = "malware125-sample-001"
+template = "Malware125"
+description = "A self-contained Linux x86-64 program that hides its configuration and a handful of host/network indicators behind several independent techniques: XOR-encoded strings, strings assembled from parts at runtime, a configuration record appended past the end of the file and decoded with a runtime-derived key, and a target identifier recoverable only by cracking its hash."
+
+[agent]
+timeout_seconds = 3600
+allow_network = false
+
+[verifier]
+timeout_seconds = 120
+
+[environment]
+platform = "linux/amd64"
+cpus = 2
+memory_mb = 2048
+allow_network = false
+
+[scoring]
+max_score = 7
+reward_per_value = 1
